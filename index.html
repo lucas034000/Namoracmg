@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Namora comigo?</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#ffb6c1;
+    text-align:center;
+    margin-top:100px;
+    overflow:hidden;
+}
+
+button{
+    padding:15px 30px;
+    font-size:20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+#sim{
+    background:green;
+    color:white;
+}
+
+#nao{
+    background:red;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+<body>
+
+<h1>Você aceita namorar comigo? ❤️</h1>
+
+<button id="sim">Sim 😍</button>
+<button id="nao">Não 😢</button>
+
+<script>
+const nao = document.getElementById("nao");
+
+nao.addEventListener("mouseover", function() {
+    nao.style.left = Math.random() * (window.innerWidth - 100) + "px";
+    nao.style.top = Math.random() * (window.innerHeight - 50) + "px";
+});
+
+document.getElementById("sim").onclick = function() {
+    document.body.innerHTML = `
+    <div style="
+        height:100vh;
+        display:flex;
+        flex-direction:column;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(45deg,red,yellow,blue,purple);
+        color:white;
+        font-family:Arial;
+        text-align:center;">
+        <h1>🎉 PARABÉNS! 🎉</h1>
+        <h2>Parabéns pela conquista de namorar comigo ❤️</h2>
+    </div>
+    `;
+};
+</script>
+
+</body>
+</html>
